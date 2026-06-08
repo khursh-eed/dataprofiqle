@@ -1,0 +1,9 @@
+pip install "fastapi>=0.115" "starlette>=0.40"
+(make sure to use these)
+
+
+previously
+(falcon) khursheedfatima@Khursheeds-MacBook-Air dataprofile % python -c "import starlette; print(starlette.__version__)"
+0.36.3
+(falcon) khursheedfatima@Khursheeds-MacBook-Air dataprofile % python -c "import fastapi; print(fastapi.__version__)"
+0.110.0
